@@ -3,7 +3,7 @@ WORKDIR /go/src/github.com/undeadops/webby/
 COPY . .
 RUN GOOS=linux go build -o webby cmd/webby/*.go
 
-FROM alpine:3.6  
+FROM alpine:3.25  
 RUN apk --no-cache add ca-certificates
 WORKDIR /
 EXPOSE 5000
